@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>สภานักเรียนโรงเรียน</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+    }
+
+    header {
+      background: #007bff;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav {
+      background: #333;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 20px;
+      background: white;
+      margin: 10px;
+      border-radius: 10px;
+    }
+
+    .card {
+      background: #eee;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+      background: #222;
+      color: white;
+    }
+
+    button {
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    input, textarea {
+      width: 100%;
+      margin: 5px 0;
+      padding: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>สภานักเรียนโรงเรียน</h1>
+  <p>Student Council Website</p>
+</header>
+
+<nav>
+  <a href="#home">หน้าแรก</a>
+  <a href="#news">ข่าว</a>
+  <a href="#activity">กิจกรรม</a>
+  <a href="#team">คณะกรรมการ</a>
+  <a href="#contact">ติดต่อ</a>
+</nav>
+
+<section id="home">
+  <h2>ยินดีต้อนรับ</h2>
+  <p>เว็บไซต์นี้จัดทำโดยสภานักเรียน เพื่อแจ้งข่าวสารและรับฟังความคิดเห็น</p>
+</section>
+
+<section id="news">
+  <h2>ข่าวประชาสัมพันธ์</h2>
+  <div class="card">📢 ประกาศสอบกลางภาค</div>
+  <div class="card">📢 กิจกรรมกีฬาสี</div>
+</section>
+
+<section id="activity">
+  <h2>กิจกรรม</h2>
+  <div class="card">🏆 กีฬาสี</div>
+  <div class="card">🎤 การประกวดร้องเพลง</div>
+</section>
+
+<section id="team">
+  <h2>คณะกรรมการ</h2>
+  <div class="card">ประธาน: นาย A</div>
+  <div class="card">รองประธาน: นางสาว B</div>
+</section>
+
+<section id="contact">
+  <h2>เสนอความคิดเห็น</h2>
+  <input type="text" placeholder="ชื่อของคุณ">
+  <textarea placeholder="ความคิดเห็น"></textarea>
+  <button onclick="sendMessage()">ส่ง</button>
+</section>
+
+<footer>
+  <p>© 2026 Student Council</p>
+</footer>
+
+<script>
+  function sendMessage() {
+    alert("ส่งความคิดเห็นเรียบร้อย!");
+  }
+</script>
+
+</body>
+</html>
